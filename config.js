@@ -14,7 +14,7 @@ const WEDDING = {
   storyPhoto: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85",
   venue: "The Grand Palace",
   address: "Surat, Gujarat, India",
-  mapQuery: "The Grand Palace, Surat, Gujarat, India",
+  mapQuery: "Sahkar nagar ni wadi, Kamrej Char Rasta, Surat, Gujarat, India",
   whatsapp: "91XXXXXXXXXX",
   music: "", // Add a path such as assets/music.mp3. Use music you own or are licensed to use.
   events: [
