@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6e1727">
+<title>Our Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="music-pill"><button id="musicBtn" aria-label="Toggle music">♫ <span>Play music</span></button></div>
+<section id="cover" class="cover">
+  <div class="cover-flower flower-a">✿</div><div class="cover-flower flower-b">✿</div>
+  <div class="envelope-wrap">
+    <p class="eyebrow">TOGETHER WITH THEIR FAMILIES</p>
+    <div class="wax">G</div>
+    <div class="envelope">
+      <div class="envelope-top"></div>
+      <div class="envelope-letter">
+        <span class="smallcaps">THE WEDDING OF</span>
+        <h1 id="coverNames">Aarav <i>&</i> Kiara</h1>
+        <p id="coverDate">12 • 12 • 2026</p>
+      </div>
+    </div>
+    <button id="openInvite" class="open-btn">OPEN INVITATION <span>↗</span></button>
+    <p class="cover-note">A little note, sealed with love</p>
+  </div>
+</section>
+
+<header class="site-header">
+  <a href="#home" class="brand" id="brandNames">A <span>♥</span> K</a>
+  <nav><a href="#story">OUR STORY</a><a href="#events">CELEBRATIONS</a><a href="#gallery">GALLERY</a><a href="#rsvp">RSVP</a></nav>
+  <a class="nav-rsvp" href="#rsvp">KINDLY RESPOND</a>
+</header>
+
+<main id="mainSite" class="hidden">
+<section id="home" class="hero section-pad">
+  <div class="hero-floral">❀</div>
+  <p class="eyebrow">WITH THE BLESSINGS OF OUR FAMILIES</p>
+  <p class="script">We joyfully invite you to celebrate</p>
+  <h1><span id="brideName">Kiara</span><em>&</em><span id="groomName">Aarav</span></h1>
+  <div class="ornament">✦ ───────── ✦</div>
+  <p class="hero-sub">THE BEGINNING OF FOREVER</p>
+  <p class="hero-date" id="heroDate">SATURDAY, 12 DECEMBER 2026</p>
+  <a href="#events" class="outline-btn">EXPLORE THE CELEBRATIONS ↓</a>
+</section>
+
+<section class="intro section-pad">
+  <p class="eyebrow">A NOTE FROM OUR HEARTS</p>
+  <h2>Two hearts, one beautiful journey</h2>
+  <p id="welcomeText" class="body-copy">With the love and blessings of our families, we invite you to join us as we begin our forever. Your presence will make our celebration even more special.</p>
+  <div class="family-line"><span id="brideFamily">Daughter of Mr. & Mrs. Sharma</span><b>✦</b><span id="groomFamily">Son of Mr. & Mrs. Mehta</span></div>
+</section>
+
+<section id="story" class="story section-pad">
+  <div class="story-image"><img id="storyPhoto" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85" alt="Wedding celebration"></div>
+  <div class="story-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Our story</h2><p id="storyText">Some stories are written in the stars. Ours began with a hello, grew with countless little moments, and led us to this beautiful day. We cannot wait to celebrate the next chapter with you.</p><div class="signature" id="storySignature">With love, Kiara & Aarav</div></div>
+</section>
+
+<section id="events" class="events section-pad">
+  <p class="eyebrow">SAVE THE DATES</p><h2>Our celebrations</h2><p class="section-lead">A few days filled with colour, laughter, music and love.</p>
+  <div id="eventCards" class="event-grid"></div>
+</section>
+
+<section class="countdown section-pad">
+  <p class="eyebrow">THE COUNTDOWN BEGINS</p><h2>Until we say “I do”</h2>
+  <div class="count-grid"><div><strong id="days">00</strong><span>DAYS</span></div><div><strong id="hours">00</strong><span>HOURS</span></div><div><strong id="minutes">00</strong><span>MINUTES</span></div><div><strong id="seconds">00</strong><span>SECONDS</span></div></div>
+</section>
+
+<section id="gallery" class="gallery section-pad">
+  <p class="eyebrow">MOMENTS WE CHERISH</p><h2>Our gallery</h2><p class="section-lead">A glimpse of the memories we hold close.</p>
+  <div id="galleryGrid" class="gallery-grid"></div>
+</section>
+
+<section class="venue section-pad">
+  <div><p class="eyebrow">WHERE THE MAGIC HAPPENS</p><h2>Join us at the celebration</h2><p id="venueName">The Grand Palace</p><p id="venueAddress">Surat, Gujarat, India</p><a id="mapLink" class="outline-btn" target="_blank" rel="noopener">GET DIRECTIONS ↗</a></div>
+  <div class="venue-mark">✿<span>WE CAN'T WAIT<br>TO SEE YOU</span>✿</div>
+</section>
+
+<section id="rsvp" class="rsvp section-pad">
+  <p class="eyebrow">KINDLY RESPOND</p><h2>Will you join us?</h2><p class="section-lead">Please let us know. We would be delighted to celebrate with you.</p>
+  <form id="rsvpForm">
+    <label>Your name<input required name="name" placeholder="Full name"></label>
+    <label>Number of guests<select name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+    <label>Will you attend?<select name="attending"><option value="Joyfully accepts">Joyfully accepts</option><option value="Regretfully declines">Regretfully declines</option></select></label>
+    <label>A little message<textarea name="message" rows="3" placeholder="Leave your wishes (optional)"></textarea></label>
+    <button class="solid-btn" type="submit">SEND RSVP VIA WHATSAPP ↗</button>
+    <p class="form-hint">This opens WhatsApp with your response ready to send. No guest data is stored on this website.</p>
+  </form>
+</section>
+
+<footer><div class="footer-flower">❀</div><p class="eyebrow">WITH LOVE AND GRATITUDE</p><h2 id="footerNames">Kiara & Aarav</h2><p id="footerDate">12 • 12 • 2026</p><p class="copyright">MADE WITH LOVE FOR OUR FAVOURITE PEOPLE</p></footer>
+</main>
+<a class="back-top" href="#home">↑</a>
+<script src="config.js"></script><script src="script.js"></script>
+</body></html>
