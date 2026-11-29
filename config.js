@@ -3,12 +3,12 @@
    For RSVP, add your WhatsApp number with country code, digits only (India: 91XXXXXXXXXX).
 */
 const WEDDING = {
-  bride: "Kiara",
-  groom: "Aarav",
-  date: "2026-12-12",
-  dateLabel: "Saturday, 12 December 2026",
-  brideFamily: "Daughter of Mr. & Mrs. Sharma",
-  groomFamily: "Son of Mr. & Mrs. Mehta",
+  bride: "Jaimini",
+  groom: "Mayur",
+  date: "2027-02-19",
+  dateLabel: "Friday, 19 February 2027",
+  brideFamily: "Daughter of Mr. Anilbhai Patel & Mrs. Patel",
+  groomFamily: "Son of Mr. & Mrs. Patel",
   welcome: "With the love and blessings of our families, we invite you to join us as we begin our forever. Your presence will make our celebration even more special.",
   story: "Some stories are written in the stars. Ours began with a hello, grew with countless little moments, and led us to this beautiful day. We cannot wait to celebrate the next chapter with you.",
   storyPhoto: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85",
