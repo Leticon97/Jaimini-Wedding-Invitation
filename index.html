@@ -1,99 +1,122 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#6e1727">
-<title>Our Wedding Invitation</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#7b1f2c">
+  <meta name="description" content="A wedding invitation, made with love.">
+  <title>Our Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="music-pill"><button id="musicBtn" aria-label="Toggle music">♫ <span>Play music</span></button></div>
-<section id="cover" class="cover">
-  <div class="cover-flower flower-a">✿</div><div class="cover-flower flower-b">✿</div>
-  <div class="envelope-wrap">
-    <p class="eyebrow">TOGETHER WITH THEIR FAMILIES</p>
-    <div class="wax">G</div>
-    <div class="envelope">
-      <div class="envelope-top"></div>
-      <div class="envelope-letter">
-        <span class="smallcaps">THE WEDDING OF</span>
-        <h1 id="coverNames">Aarav <i>&</i> Kiara</h1>
-        <p id="coverDate">12 • 12 • 2026</p>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="music-control"><button id="musicBtn" type="button" aria-label="Play background music"><span class="music-icon">♫</span><span id="musicLabel">Music</span></button></div>
+
+  <section id="cover" class="cover" aria-label="Wedding invitation cover">
+    <div class="cover-glow"></div><div class="cover-sprig sprig-left">✽</div><div class="cover-sprig sprig-right">✽</div>
+    <div class="cover-content">
+      <p class="cover-kicker">TOGETHER WITH THEIR FAMILIES</p>
+      <div class="cover-monogram" id="coverMonogram">A <span>✦</span> K</div>
+      <p class="cover-label">REQUEST THE PLEASURE OF YOUR COMPANY</p>
+      <div class="envelope-scene" id="envelopeScene">
+        <div class="envelope-shadow"></div>
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-letter">
+            <span class="letter-eyebrow">THE WEDDING CELEBRATION OF</span>
+            <strong id="coverNames">Aarav <i>&</i> Kiara</strong>
+            <span class="letter-date" id="coverDate">12 • 12 • 2026</span>
+          </div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal" aria-hidden="true">G</div>
+        </div>
       </div>
+      <button id="openInvite" class="open-invite" type="button"><span>OPEN YOUR INVITATION</span><b>↓</b></button>
+      <p class="cover-footnote">A LITTLE NOTE, SEALED WITH LOVE</p>
     </div>
-    <button id="openInvite" class="open-btn">OPEN INVITATION <span>↗</span></button>
-    <p class="cover-note">A little note, sealed with love</p>
+    <div class="cover-bottom">SCROLL TO EXPLORE <span>↓</span></div>
+  </section>
+
+  <div id="invitation" class="invitation is-locked">
+    <header class="site-header">
+      <a class="brand" href="#home" id="brandNames">A <span>♥</span> K</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav id="mainNav"><a href="#home">HOME</a><a href="#story">OUR STORY</a><a href="#events">CELEBRATIONS</a><a href="#gallery">GALLERY</a><a href="#rsvp">RSVP</a></nav>
+      <a class="header-rsvp" href="#rsvp">KINDLY RESPOND <span>↗</span></a>
+    </header>
+
+    <main>
+      <section id="home" class="hero section-shell">
+        <div class="hero-ornament top-ornament">✽</div>
+        <p class="eyebrow reveal">WITH THE BLESSINGS OF OUR FAMILIES</p>
+        <p class="hero-script reveal">Together with our families,</p>
+        <h1 class="hero-names reveal"><span id="brideName">Kiara</span><em>&</em><span id="groomName">Aarav</span></h1>
+        <div class="ornament-rule reveal"><span></span>✦<span></span></div>
+        <p class="hero-invite reveal">JOYFULLY INVITE YOU TO CELEBRATE THE BEGINNING OF THEIR FOREVER</p>
+        <p class="hero-date reveal" id="heroDate">SATURDAY, 12 DECEMBER 2026</p>
+        <a href="#events" class="text-link reveal">EXPLORE THE CELEBRATIONS <span>↓</span></a>
+        <div class="hero-bottom-flower">❀</div>
+      </section>
+
+      <section class="welcome section-shell reveal">
+        <div class="section-index">01 <span>—</span> A NOTE FROM OUR HEARTS</div>
+        <div class="welcome-inner"><p class="script-line">A day to remember,</p><h2>Two families.<br><i>One beautiful</i> beginning.</h2><p id="welcomeText" class="body-copy">With the love and blessings of our families, we invite you to join us as we begin our forever. Your presence will make our celebration even more special.</p>
+          <div class="family-pair"><div><span>THE BRIDE</span><p id="brideFamily">Daughter of Mr. & Mrs. Sharma</p></div><b>✦</b><div><span>THE GROOM</span><p id="groomFamily">Son of Mr. & Mrs. Mehta</p></div></div>
+        </div>
+      </section>
+
+      <section id="story" class="story section-shell">
+        <div class="story-photo-wrap reveal"><img id="storyPhoto" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85" alt="Wedding celebration"><span class="photo-caption">A MOMENT, A MEMORY, A FOREVER</span></div>
+        <div class="story-copy reveal"><div class="section-index">02 <span>—</span> A LITTLE ABOUT US</div><p class="script-line">It was always you</p><h2>Our<br><i>story</i></h2><div class="small-rule"></div><p id="storyText" class="body-copy">Some stories are written in the stars. Ours began with a hello, grew with countless little moments, and led us to this beautiful day. We cannot wait to celebrate the next chapter with you.</p><p class="signature" id="storySignature">With love, Kiara & Aarav</p></div>
+      </section>
+
+      <section id="events" class="events section-shell">
+        <div class="section-index reveal">03 <span>—</span> SAVE THE DATES</div>
+        <div class="events-heading reveal"><div><p class="script-line">The celebrations</p><h2>Join us for<br><i>the festivities</i></h2></div><p class="body-copy">A few beautiful days filled with colour, laughter, music and love. We would be delighted to have you with us.</p></div>
+        <div id="eventCards" class="event-list"></div>
+      </section>
+
+      <section class="countdown-section section-shell reveal">
+        <div class="countdown-flower">✽</div><p class="eyebrow">THE COUNTDOWN BEGINS</p><h2>Until we say <i>“I do”</i></h2>
+        <div class="count-grid"><div><strong id="days">00</strong><span>DAYS</span></div><b>:</b><div><strong id="hours">00</strong><span>HOURS</span></div><b>:</b><div><strong id="minutes">00</strong><span>MINUTES</span></div><b>:</b><div><strong id="seconds">00</strong><span>SECONDS</span></div></div>
+        <p class="countdown-note" id="countdownNote">THE BEST IS YET TO COME</p>
+      </section>
+
+      <section id="gallery" class="gallery section-shell">
+        <div class="section-index reveal">04 <span>—</span> MOMENTS WE CHERISH</div>
+        <div class="gallery-heading reveal"><div><p class="script-line">Little glimpses</p><h2>Our <i>gallery</i></h2></div><p class="body-copy">A collection of moments, smiles and memories close to our hearts.</p></div>
+        <div id="galleryGrid" class="gallery-grid"></div>
+        <p class="gallery-hint reveal">TAP A PHOTOGRAPH TO VIEW</p>
+      </section>
+
+      <section class="venue section-shell reveal">
+        <div class="venue-top"><p class="eyebrow">05 — WHERE THE MAGIC HAPPENS</p><div class="venue-flower">❀</div></div>
+        <p class="script-line">The place to be</p><h2>Meet us<br><i>there</i></h2>
+        <div class="venue-details"><h3 id="venueName">The Grand Palace</h3><p id="venueAddress">Surat, Gujarat, India</p><a id="mapLink" class="map-button" target="_blank" rel="noopener">GET DIRECTIONS <span>↗</span></a></div>
+      </section>
+
+      <section id="rsvp" class="rsvp section-shell reveal">
+        <p class="eyebrow">06 — KINDLY RESPOND</p><p class="script-line">Your presence is our present</p><h2>Will you<br><i>join us?</i></h2>
+        <p class="body-copy">Please let us know if you can make it. We cannot wait to celebrate with you.</p>
+        <form id="rsvpForm" class="rsvp-form">
+          <label>YOUR NAME<input required name="name" placeholder="Full name" autocomplete="name"></label>
+          <div class="form-row"><label>NUMBER OF GUESTS<select name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></label><label>WILL YOU ATTEND?<select name="attending"><option value="Joyfully accepts">Joyfully accepts</option><option value="Regretfully declines">Regretfully declines</option></select></label></div>
+          <label>A LITTLE MESSAGE<textarea name="message" rows="3" placeholder="Share your wishes (optional)"></textarea></label>
+          <button class="submit-button" type="submit">SEND RSVP VIA WHATSAPP <span>↗</span></button>
+          <p class="form-note">Your response opens in WhatsApp, ready for you to send. No guest information is stored on this website.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer section-shell"><div class="footer-ornament">✽</div><p class="eyebrow">WITH LOVE AND GRATITUDE</p><h2 id="footerNames">Kiara <i>&</i> Aarav</h2><p class="footer-date" id="footerDate">12 • 12 • 2026</p><div class="footer-rule"></div><p class="footer-note">MADE WITH LOVE FOR OUR FAVOURITE PEOPLE</p></footer>
   </div>
-</section>
 
-<header class="site-header">
-  <a href="#home" class="brand" id="brandNames">A <span>♥</span> K</a>
-  <nav><a href="#story">OUR STORY</a><a href="#events">CELEBRATIONS</a><a href="#gallery">GALLERY</a><a href="#rsvp">RSVP</a></nav>
-  <a class="nav-rsvp" href="#rsvp">KINDLY RESPOND</a>
-</header>
-
-<main id="mainSite" class="hidden">
-<section id="home" class="hero section-pad">
-  <div class="hero-floral">❀</div>
-  <p class="eyebrow">WITH THE BLESSINGS OF OUR FAMILIES</p>
-  <p class="script">We joyfully invite you to celebrate</p>
-  <h1><span id="brideName">Kiara</span><em>&</em><span id="groomName">Aarav</span></h1>
-  <div class="ornament">✦ ───────── ✦</div>
-  <p class="hero-sub">THE BEGINNING OF FOREVER</p>
-  <p class="hero-date" id="heroDate">SATURDAY, 12 DECEMBER 2026</p>
-  <a href="#events" class="outline-btn">EXPLORE THE CELEBRATIONS ↓</a>
-</section>
-
-<section class="intro section-pad">
-  <p class="eyebrow">A NOTE FROM OUR HEARTS</p>
-  <h2>Two hearts, one beautiful journey</h2>
-  <p id="welcomeText" class="body-copy">With the love and blessings of our families, we invite you to join us as we begin our forever. Your presence will make our celebration even more special.</p>
-  <div class="family-line"><span id="brideFamily">Daughter of Mr. & Mrs. Sharma</span><b>✦</b><span id="groomFamily">Son of Mr. & Mrs. Mehta</span></div>
-</section>
-
-<section id="story" class="story section-pad">
-  <div class="story-image"><img id="storyPhoto" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85" alt="Wedding celebration"></div>
-  <div class="story-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Our story</h2><p id="storyText">Some stories are written in the stars. Ours began with a hello, grew with countless little moments, and led us to this beautiful day. We cannot wait to celebrate the next chapter with you.</p><div class="signature" id="storySignature">With love, Kiara & Aarav</div></div>
-</section>
-
-<section id="events" class="events section-pad">
-  <p class="eyebrow">SAVE THE DATES</p><h2>Our celebrations</h2><p class="section-lead">A few days filled with colour, laughter, music and love.</p>
-  <div id="eventCards" class="event-grid"></div>
-</section>
-
-<section class="countdown section-pad">
-  <p class="eyebrow">THE COUNTDOWN BEGINS</p><h2>Until we say “I do”</h2>
-  <div class="count-grid"><div><strong id="days">00</strong><span>DAYS</span></div><div><strong id="hours">00</strong><span>HOURS</span></div><div><strong id="minutes">00</strong><span>MINUTES</span></div><div><strong id="seconds">00</strong><span>SECONDS</span></div></div>
-</section>
-
-<section id="gallery" class="gallery section-pad">
-  <p class="eyebrow">MOMENTS WE CHERISH</p><h2>Our gallery</h2><p class="section-lead">A glimpse of the memories we hold close.</p>
-  <div id="galleryGrid" class="gallery-grid"></div>
-</section>
-
-<section class="venue section-pad">
-  <div><p class="eyebrow">WHERE THE MAGIC HAPPENS</p><h2>Join us at the celebration</h2><p id="venueName">The Grand Palace</p><p id="venueAddress">Surat, Gujarat, India</p><a id="mapLink" class="outline-btn" target="_blank" rel="noopener">GET DIRECTIONS ↗</a></div>
-  <div class="venue-mark">✿<span>WE CAN'T WAIT<br>TO SEE YOU</span>✿</div>
-</section>
-
-<section id="rsvp" class="rsvp section-pad">
-  <p class="eyebrow">KINDLY RESPOND</p><h2>Will you join us?</h2><p class="section-lead">Please let us know. We would be delighted to celebrate with you.</p>
-  <form id="rsvpForm">
-    <label>Your name<input required name="name" placeholder="Full name"></label>
-    <label>Number of guests<select name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></label>
-    <label>Will you attend?<select name="attending"><option value="Joyfully accepts">Joyfully accepts</option><option value="Regretfully declines">Regretfully declines</option></select></label>
-    <label>A little message<textarea name="message" rows="3" placeholder="Leave your wishes (optional)"></textarea></label>
-    <button class="solid-btn" type="submit">SEND RSVP VIA WHATSAPP ↗</button>
-    <p class="form-hint">This opens WhatsApp with your response ready to send. No guest data is stored on this website.</p>
-  </form>
-</section>
-
-<footer><div class="footer-flower">❀</div><p class="eyebrow">WITH LOVE AND GRATITUDE</p><h2 id="footerNames">Kiara & Aarav</h2><p id="footerDate">12 • 12 • 2026</p><p class="copyright">MADE WITH LOVE FOR OUR FAVOURITE PEOPLE</p></footer>
-</main>
-<a class="back-top" href="#home">↑</a>
-<script src="config.js"></script><script src="script.js"></script>
-</body></html>
+  <div id="lightbox" class="lightbox" aria-hidden="true"><button id="lightboxClose" aria-label="Close image">×</button><button id="lightboxPrev" aria-label="Previous image">‹</button><img id="lightboxImage" alt="Wedding gallery photograph"><button id="lightboxNext" aria-label="Next image">›</button><p id="lightboxCount"></p></div>
+  <a href="#home" class="back-top" aria-label="Back to top">↑</a>
+  <script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>

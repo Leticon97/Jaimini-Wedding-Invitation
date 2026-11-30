@@ -1,28 +1,31 @@
-# Gulmohar-inspired wedding invitation (editable starter)
+# Gulmohar-inspired wedding invitation — upgraded version
 
-A responsive, single-page wedding invitation website with an envelope-opening cover, event cards, countdown, gallery, map links, optional background music, and WhatsApp RSVP.
+This is an original, editable wedding invitation website inspired by the visual direction of the Invifest Gulmohar template (deep gulmohar red, warm ivory, elegant typography, a sealed-envelope opening and quiet transitions). It is not Invifest's source code or a pixel-perfect copy.
 
-## Quick start
-1. Unzip this folder.
-2. Open `config.js` in any text editor (Notepad on Windows works).
-3. Replace the sample names, date, family details, event information, venue, WhatsApp number and photo URLs.
-4. Open `index.html` in Chrome to preview. Internet is needed for Google Fonts and the sample online photos.
-5. For your own photos, put image files in `assets/` and use paths such as `assets/couple.jpg` in `config.js`.
-6. For music, add a licensed/owned MP3 file to `assets/` and set `music: "assets/music.mp3"` in `config.js`.
+## Files
+- `index.html` — page structure and invitation sections
+- `style.css` — responsive design, envelope animation, transitions and layout
+- `script.js` — envelope opening, scroll reveals, countdown, event cards, gallery lightbox, mobile navigation and WhatsApp RSVP
+- `config.js` — names, dates, family details, events, venue, photos, WhatsApp number and optional music
 
-## Free publishing with GitHub Pages
-1. Create/sign in to a free account at https://github.com
-2. Create a new public repository, e.g. `our-wedding`.
-3. Upload the contents of this folder (index.html, style.css, config.js, script.js, README.md, assets folder).
-4. In the repository, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, then Save.
-6. GitHub will publish a free website link after deployment. Share that link on WhatsApp.
+## Publish this upgrade to your existing GitHub Pages repository
+1. Keep a copy of your current repository files as a backup.
+2. Open your repository in Chrome on Android or on a PC.
+3. Choose **Add file → Upload files**.
+4. Upload the four files above (`index.html`, `style.css`, `script.js`, `README.md`) and also upload the `config.js` supplied in this ZIP if you want to restore the sample settings. If you have already edited your own `config.js`, keep your existing one and do not overwrite it.
+5. Commit the changes to the same `main` branch and repository root. GitHub Pages should publish the update automatically.
+6. Refresh your live site. On Android Chrome, if the old design remains, open the page in an Incognito tab or clear the site's cached files and reload.
 
-## Important notes
-- This is an original Gulmohar-inspired design, not a copy of Invifest's proprietary source code, artwork or exact layout.
-- RSVP uses WhatsApp. It does not collect or save guest responses in a database.
-- Replace the sample `91XXXXXXXXXX` with the hosts' WhatsApp number including country code, digits only.
-- The event date, time and countdown are examples. Update them before publishing.
-- External photo URLs are sample placeholders; replace them with your own photos or images you have permission to use.
-- Background music is not bundled. Add only music you own or are licensed to use. Browsers generally require a guest tap before audio can play.
-- GitHub Pages is free for public repositories; the site URL is public. Do not put private information in the config.
+## Personalize the invitation
+Edit `config.js`. Use your actual names, date (`YYYY-MM-DD`), date label, family lines, story, event list, gallery image URLs, venue/map query and WhatsApp number. For India, enter the WhatsApp number with country code 91 and digits only. Do not include `+` or spaces.
+
+## Music
+Music is optional. Add an MP3 that you own or have permission to use (for example `assets/music.mp3`), then set `music: "assets/music.mp3"` in `config.js`. Browsers only allow playback after the visitor taps the music control.
+
+## RSVP
+The RSVP form prepares a WhatsApp message. It does not save guest responses to a database. Add a valid WhatsApp number in `config.js`.
+
+## Notes
+- Designed for mobile and desktop, with no build step or paid hosting required.
+- Google Fonts and the sample photographs load from external services; visitors need an internet connection to load them.
+- Replace all sample names, dates, venue and photographs before sharing the final invitation.
