@@ -1,31 +1,44 @@
-# Gulmohar-inspired wedding invitation — upgraded version
+# Gulmohar-inspired wedding invitation — V3 modular edition
 
-This is an original, editable wedding invitation website inspired by the visual direction of the Invifest Gulmohar template (deep gulmohar red, warm ivory, elegant typography, a sealed-envelope opening and quiet transitions). It is not Invifest's source code or a pixel-perfect copy.
+V3 keeps the V2 visual design, colour palette, typography, content, envelope cover, event cards, countdown, gallery lightbox, venue, WhatsApp RSVP and music control. The main improvement is a modular JavaScript structure and a more reliable invitation-opening/reveal flow.
+
+## What's new in V3
+- Fixed invitation opening flow: the cover is removed after its animation and the invitation is explicitly unlocked.
+- Prevented the blank-screen/reveal issue by making existing invitation content visible immediately after opening. Scroll reveal remains available for elements that are added later.
+- Split JavaScript into small independent modules so future changes to gallery, RSVP, music, countdown or navigation do not require editing one large script.
+- Added stable section identifiers (`data-section`) to prepare for the future drag-and-drop builder.
+- Kept the V2 CSS and design direction, with small reliability additions.
+- No build tools, frameworks, paid hosting or installation required.
 
 ## Files
-- `index.html` — page structure and invitation sections
-- `style.css` — responsive design, envelope animation, transitions and layout
-- `script.js` — envelope opening, scroll reveals, countdown, event cards, gallery lightbox, mobile navigation and WhatsApp RSVP
-- `config.js` — names, dates, family details, events, venue, photos, WhatsApp number and optional music
+- `index.html` — page structure and wedding sections
+- `style.css` — original V2 styling plus V3 reliability rules
+- `config.js` — wedding names, dates, families, events, venue, gallery, music and WhatsApp settings
+- `js/app.js` — initializes the website modules
+- `js/modules/content.js` — fills the page from `config.js`
+- `js/modules/invitation.js` — opening animation and unlock behavior
+- `js/modules/reveals.js` — scroll reveal behavior
+- `js/modules/navigation.js` — mobile menu
+- `js/modules/countdown.js` — countdown timer
+- `js/modules/gallery.js` — gallery lightbox
+- `js/modules/rsvp.js` — WhatsApp RSVP
+- `js/modules/music.js` — optional background music
 
-## Publish this upgrade to your existing GitHub Pages repository
-1. Keep a copy of your current repository files as a backup.
-2. Open your repository in Chrome on Android or on a PC.
-3. Choose **Add file → Upload files**.
-4. Upload the four files above (`index.html`, `style.css`, `script.js`, `README.md`) and also upload the `config.js` supplied in this ZIP if you want to restore the sample settings. If you have already edited your own `config.js`, keep your existing one and do not overwrite it.
-5. Commit the changes to the same `main` branch and repository root. GitHub Pages should publish the update automatically.
-6. Refresh your live site. On Android Chrome, if the old design remains, open the page in an Incognito tab or clear the site's cached files and reload.
+## Publish to GitHub Pages
+1. Back up your current repository first.
+2. Extract this ZIP on your phone or computer.
+3. Upload **all files and folders inside the extracted V3 folder** to the root of your existing GitHub repository. Keep the `js` folder and its `modules` subfolder structure.
+4. Replace the old `index.html` and `style.css` with the V3 versions. Keep your own `config.js` if you have already personalized it; otherwise use the sample one in this ZIP.
+5. Commit the upload to your Pages branch (usually `main`).
+6. Wait for GitHub Pages to finish deploying, then open the website in a fresh/incognito browser tab if the old version is cached.
 
-## Personalize the invitation
-Edit `config.js`. Use your actual names, date (`YYYY-MM-DD`), date label, family lines, story, event list, gallery image URLs, venue/map query and WhatsApp number. For India, enter the WhatsApp number with country code 91 and digits only. Do not include `+` or spaces.
+**Important:** `js/app.js` uses JavaScript modules. Open the site through GitHub Pages or a local web server; opening `index.html` directly as a `file://` URL may block module imports in some browsers.
 
-## Music
-Music is optional. Add an MP3 that you own or have permission to use (for example `assets/music.mp3`), then set `music: "assets/music.mp3"` in `config.js`. Browsers only allow playback after the visitor taps the music control.
+## Personalize the website
+Edit `config.js`. Dates use `YYYY-MM-DD`. Add your real couple names, family details, event list, venue, gallery image paths/URLs and WhatsApp number. For India, use country code 91 followed by digits only. Keep `music` empty until you add an MP3 you own or are licensed to use.
 
-## RSVP
-The RSVP form prepares a WhatsApp message. It does not save guest responses to a database. Add a valid WhatsApp number in `config.js`.
+## Music and RSVP
+Music starts only after the visitor taps the music control, as required by modern browsers. RSVP prepares a WhatsApp message and does not store guest information on a server.
 
-## Notes
-- Designed for mobile and desktop, with no build step or paid hosting required.
-- Google Fonts and the sample photographs load from external services; visitors need an internet connection to load them.
-- Replace all sample names, dates, venue and photographs before sharing the final invitation.
+## Future builder preparation
+The major content areas have stable `data-section` identifiers. The next development stage can use these identifiers to enable/disable and reorder sections through configuration, followed by a visual drag-and-drop builder.

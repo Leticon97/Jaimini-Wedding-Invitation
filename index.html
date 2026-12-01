@@ -62,44 +62,44 @@
         <div class="hero-bottom-flower">❀</div>
       </section>
 
-      <section class="welcome section-shell reveal">
+      <section id="welcome" data-section="welcome" class="welcome section-shell reveal">
         <div class="section-index">01 <span>—</span> A NOTE FROM OUR HEARTS</div>
         <div class="welcome-inner"><p class="script-line">A day to remember,</p><h2>Two families.<br><i>One beautiful</i> beginning.</h2><p id="welcomeText" class="body-copy">With the love and blessings of our families, we invite you to join us as we begin our forever. Your presence will make our celebration even more special.</p>
           <div class="family-pair"><div><span>THE BRIDE</span><p id="brideFamily">Daughter of Mr. & Mrs. Sharma</p></div><b>✦</b><div><span>THE GROOM</span><p id="groomFamily">Son of Mr. & Mrs. Mehta</p></div></div>
         </div>
       </section>
 
-      <section id="story" class="story section-shell">
+      <section id="story" data-section="story" class="story section-shell">
         <div class="story-photo-wrap reveal"><img id="storyPhoto" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85" alt="Wedding celebration"><span class="photo-caption">A MOMENT, A MEMORY, A FOREVER</span></div>
         <div class="story-copy reveal"><div class="section-index">02 <span>—</span> A LITTLE ABOUT US</div><p class="script-line">It was always you</p><h2>Our<br><i>story</i></h2><div class="small-rule"></div><p id="storyText" class="body-copy">Some stories are written in the stars. Ours began with a hello, grew with countless little moments, and led us to this beautiful day. We cannot wait to celebrate the next chapter with you.</p><p class="signature" id="storySignature">With love, Kiara & Aarav</p></div>
       </section>
 
-      <section id="events" class="events section-shell">
+      <section id="events" data-section="events" class="events section-shell">
         <div class="section-index reveal">03 <span>—</span> SAVE THE DATES</div>
         <div class="events-heading reveal"><div><p class="script-line">The celebrations</p><h2>Join us for<br><i>the festivities</i></h2></div><p class="body-copy">A few beautiful days filled with colour, laughter, music and love. We would be delighted to have you with us.</p></div>
         <div id="eventCards" class="event-list"></div>
       </section>
 
-      <section class="countdown-section section-shell reveal">
+      <section id="countdown" data-section="countdown" class="countdown-section section-shell reveal">
         <div class="countdown-flower">✽</div><p class="eyebrow">THE COUNTDOWN BEGINS</p><h2>Until we say <i>“I do”</i></h2>
         <div class="count-grid"><div><strong id="days">00</strong><span>DAYS</span></div><b>:</b><div><strong id="hours">00</strong><span>HOURS</span></div><b>:</b><div><strong id="minutes">00</strong><span>MINUTES</span></div><b>:</b><div><strong id="seconds">00</strong><span>SECONDS</span></div></div>
         <p class="countdown-note" id="countdownNote">THE BEST IS YET TO COME</p>
       </section>
 
-      <section id="gallery" class="gallery section-shell">
+      <section id="gallery" data-section="gallery" class="gallery section-shell">
         <div class="section-index reveal">04 <span>—</span> MOMENTS WE CHERISH</div>
         <div class="gallery-heading reveal"><div><p class="script-line">Little glimpses</p><h2>Our <i>gallery</i></h2></div><p class="body-copy">A collection of moments, smiles and memories close to our hearts.</p></div>
         <div id="galleryGrid" class="gallery-grid"></div>
         <p class="gallery-hint reveal">TAP A PHOTOGRAPH TO VIEW</p>
       </section>
 
-      <section class="venue section-shell reveal">
+      <section id="venue" data-section="venue" class="venue section-shell reveal">
         <div class="venue-top"><p class="eyebrow">05 — WHERE THE MAGIC HAPPENS</p><div class="venue-flower">❀</div></div>
         <p class="script-line">The place to be</p><h2>Meet us<br><i>there</i></h2>
         <div class="venue-details"><h3 id="venueName">The Grand Palace</h3><p id="venueAddress">Surat, Gujarat, India</p><a id="mapLink" class="map-button" target="_blank" rel="noopener">GET DIRECTIONS <span>↗</span></a></div>
       </section>
 
-      <section id="rsvp" class="rsvp section-shell reveal">
+      <section id="rsvp" data-section="rsvp" class="rsvp section-shell reveal">
         <p class="eyebrow">06 — KINDLY RESPOND</p><p class="script-line">Your presence is our present</p><h2>Will you<br><i>join us?</i></h2>
         <p class="body-copy">Please let us know if you can make it. We cannot wait to celebrate with you.</p>
         <form id="rsvpForm" class="rsvp-form">
@@ -112,11 +112,12 @@
       </section>
     </main>
 
-    <footer class="footer section-shell"><div class="footer-ornament">✽</div><p class="eyebrow">WITH LOVE AND GRATITUDE</p><h2 id="footerNames">Kiara <i>&</i> Aarav</h2><p class="footer-date" id="footerDate">12 • 12 • 2026</p><div class="footer-rule"></div><p class="footer-note">MADE WITH LOVE FOR OUR FAVOURITE PEOPLE</p></footer>
+    <footer id="thankyou" data-section="thankyou" class="footer section-shell"><div class="footer-ornament">✽</div><p class="eyebrow">WITH LOVE AND GRATITUDE</p><h2 id="footerNames">Kiara <i>&</i> Aarav</h2><p class="footer-date" id="footerDate">12 • 12 • 2026</p><div class="footer-rule"></div><p class="footer-note">MADE WITH LOVE FOR OUR FAVOURITE PEOPLE</p></footer>
   </div>
 
   <div id="lightbox" class="lightbox" aria-hidden="true"><button id="lightboxClose" aria-label="Close image">×</button><button id="lightboxPrev" aria-label="Previous image">‹</button><img id="lightboxImage" alt="Wedding gallery photograph"><button id="lightboxNext" aria-label="Next image">›</button><p id="lightboxCount"></p></div>
   <a href="#home" class="back-top" aria-label="Back to top">↑</a>
-  <script src="config.js"></script><script src="script.js"></script>
+  <script src="config.js"></script>
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>
